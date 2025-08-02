@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  background-color: #F5F7FB;
+  font-family: 'Karla', sans-serif;
+}
+
+
+.start-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 80vh;
+  justify-content: center;
+  
+  
+}
+
+.start-page > h1 {
+  margin-bottom: 0px;
+  color: #293264;
+}
+
+.start-page > p {
+  margin-bottom: 35px;
+  color: #293264;
+}
+
+.start-page > button {
+  background-color:#4D5B9E;
+  color: white;
+  border-radius: 15px;
+  width: 193px;
+  height: 52px;
+  cursor: pointer;
+  border-style: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.blob-yellow {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.blob-blue {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+
+
+.quiz-question {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+  color: #293264;
+}
+
+.answers {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  
+}
+
+.answers > button{
+  width: auto;         /* Don't force a fixed width */
+  display: inline-block; /* Let it wrap just around text */
+  padding: 0.5em 1em;  /* Optional: some space inside */
+  white-space: nowrap;
+  height: 30px;
+  border-radius: 10px;
+  border-style: none;
+  border: 1px solid #4D5B9E;
+  cursor: pointer;
+
+
+}
+
+.questions-answers > hr {
+  width: 60%;
+  margin-top: 20px;
+  border: 0.79px solid #DBDEF0       
+  
+}
+
+
